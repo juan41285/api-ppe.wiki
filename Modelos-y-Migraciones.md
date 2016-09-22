@@ -1,0 +1,23 @@
+Los modelos y migraciones se encargan de convertir las tablas de bases de datos en objetos y migrar el comportamiento de las mismas a tablas sql. 
+
+Para conocer más leer:
+* ORM
+* ELOCUENT Laravel
+* MIGRACIONES laravel
+* Convenciones de laravel
+
+Para nuestro proyecto:
+* Como primera instancia definiremos los campos de la base de datos, las tablas y las relaciones de nuestros datos en papel o documento compartidos que nos servirán de ayuda para crear los modelos.
+
+* Dentro de la carpeta app crearemos en singular y con la primer letra en mayusculas el nombre de las tablas punto php
+* Dentro de cada archivo crearemos el siguiente código:
+
+   `<?php  namespace App;
+     use Illuminate\Database\Eloquent\Model;
+       class Nombredelatabla extends Model
+             {	
+           //	
+    }`
+* Para leer mas sobre las migraciones Y relaciones leer: 
+<http://laraveles.com/docs/5.0/eloquent>
+<http://laraveles.com/docs/5.0/eloquent#relationships>
