@@ -21,3 +21,5 @@ Para nuestro proyecto:
 * Para leer mas sobre las migraciones Y relaciones leer: 
 <http://laraveles.com/docs/5.0/eloquent>
 <http://laraveles.com/docs/5.0/eloquent#relationships>
+
+**TENER EN CUENTA QUE LUMEN AGREGA POR DEFECTO LA FECHA DE CREACION Y MODIFICACION ASI QUE NO ES NECESARIO AGREGARLAS AL MOMENTO DE MODELAR LAS TABLAS. ADEMAS EL ID SOLO DEBE LLAMARSE ID**
